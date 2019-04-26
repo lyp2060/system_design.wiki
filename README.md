@@ -24,3 +24,12 @@ Cache-coherence protocol is to maintain consistency between multiple local copie
 *   Estimation. Estimation, especially in the form of a back-of-the-envelope calculation, is important because it helps you narrow down the list of possible solutions to only the ones that are feasible. Then you have only a few prototypes or micro-benchmarks to write.
 *   Availability and Reliability. Are you thinking about how things can fail, especially in a distributed environment? Do know how to design a system to cope with network failures? Do you understand durability?
 
+DNS: domain name system
+CDN: content delivery network,is a system of distributed servers (network) that deliver pages and other Web content to a user,
+based on the geographic locations of the user, the origin of the webpage and the content delivery server.
+
+## scalabity for database
+* path1: more RAM, more RAM, sharding 
+* path2: use noSQL method, for example, mongoDB
+* use cache 
+
